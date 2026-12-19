@@ -4,7 +4,7 @@
 Caracterizar a chuva de 2025 em Divinópolis/MG a partir de dados do INMET e identificar falhas de registro da estação, avaliando o impacto para monitoramento e alertas de defesa civil.
 
  # Fonte de dados
-**INMET** - estação DIVINÓPOLIS A564, dados horários de precipitação (mm), ano de 2025.
+**INMET** - estação de DIVINÓPOLIS A564, dados horários de precipitação (mm), ano de 2025.
 
  # Tratamento dos dados
 **1.** Leitura dos dados horários (CSV do INMET) e tratamento de valores vazios ('' '').

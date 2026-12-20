@@ -16,7 +16,7 @@ Ferramentas: Python (Pandas), LibreOffice Calc, Power BI.
 
  # Limitações
 **Falha na estação:** sem registro de qualquer dado na estação citada de 05/06/2025 14:00 a 16/09/2025 14:00.
-Na série diária: dias 06/06 a 15/09 ficaram sem dados (NaN).
+Na série diária: dias 06/06 a 15/09 ficaram sem dados (`NaN`).
 Dias 05/06 e 16/09 têm registros parciais.
 Os valores de julho e agosto aparecem como 0 no gráfico devido a ausência de dado, não por ausência de chuva.
 
